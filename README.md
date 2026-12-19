@@ -1,4 +1,4 @@
-# PPJA - Fantasy Crops Continue
+# Fantasy Crops Continue
 An unofficial update to the Fantasy Crops
 
 
