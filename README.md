@@ -1,5 +1,5 @@
 # Fantasy Crops Continue
-An unofficial update to the Fantasy Crops
+Unofficial update to the Fantasy Crops
 
 
 
